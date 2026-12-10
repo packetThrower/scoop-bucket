@@ -1,16 +1,16 @@
 {
-    "version": "0.16.0-beta.1",
+    "version": "0.18.0-beta.1",
     "description": "Cross-platform serial terminal for network devices (pre-release channel)",
     "homepage": "https://github.com/packetThrower/Baudrun",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/packetThrower/Baudrun/releases/download/v0.16.0-beta.1/Baudrun_0.16.0-beta.1_x64-setup.exe",
-            "hash": "5902bad6ce894beb1e44f1cd12433c6beb91bffd5c81a8adc2dc180cbfd489d4"
+            "url": "https://github.com/packetThrower/Baudrun/releases/download/v0.18.0-beta.1/Baudrun_0.18.0-beta.1_x64-setup.exe",
+            "hash": "2e3d1f1e46db702dedee8997bfcd2afdc76c7ead662dba87d06d94498d7e5a22"
         },
         "arm64": {
-            "url": "https://github.com/packetThrower/Baudrun/releases/download/v0.16.0-beta.1/Baudrun_0.16.0-beta.1_arm64-setup.exe",
-            "hash": "3bba919314e7811f995a64e9e09691862f00fe24b4430cc7dea3ed42fbe4ad77"
+            "url": "https://github.com/packetThrower/Baudrun/releases/download/v0.18.0-beta.1/Baudrun_0.18.0-beta.1_arm64-setup.exe",
+            "hash": "687f7421bf496a99664e01ab4b4d59a5b1d776e13d8d4065b63dabf25638477d"
         }
     },
     "installer": {
