@@ -1,16 +1,16 @@
 {
-    "version": "0.8.0-beta.1",
+    "version": "0.9.0-beta.1",
     "description": "Cross-platform CLI/GUI flash programmer for the CH341A USB SPI/I²C interface (pre-release channel)",
     "homepage": "https://github.com/packetThrower/etch341",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/packetThrower/etch341/releases/download/v0.8.0-beta.1/etch341-0.8.0-beta.1-amd64-windows-setup.exe",
-            "hash": "75e3fe9a33f967e8c2330044e37dd78060ccababd850dc04d0853d3417a98db7"
+            "url": "https://github.com/packetThrower/etch341/releases/download/v0.9.0-beta.1/etch341-0.9.0-beta.1-amd64-windows-setup.exe",
+            "hash": "a97d4ebab8fcb733042163f05e967acc1763c3f143c4b7c8276b894cbb026268"
         },
         "arm64": {
-            "url": "https://github.com/packetThrower/etch341/releases/download/v0.8.0-beta.1/etch341-0.8.0-beta.1-arm64-windows-setup.exe",
-            "hash": "78793b885812a61bdb9e6ac2c8235125bd61cbdfcb7ae2001de78c935dec3d59"
+            "url": "https://github.com/packetThrower/etch341/releases/download/v0.9.0-beta.1/etch341-0.9.0-beta.1-arm64-windows-setup.exe",
+            "hash": "77e4ea297bc2517ecbb5f334f38976b51768e4e12c2418cab196caa86a85a060"
         }
     },
     "installer": {
