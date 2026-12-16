@@ -1,16 +1,16 @@
 {
-    "version": "0.15.0",
+    "version": "0.16.0",
     "description": "Local-first daily-journal and outliner note app (Logseq-style)",
     "homepage": "https://github.com/packetThrower/zorite",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/packetThrower/zorite/releases/download/v0.15.0/zorite_0.15.0_x64-setup.exe",
-            "hash": "fa5d145c48575f76fd6548fd0353f92120181ffc2976bddad747dd717884b3a0"
+            "url": "https://github.com/packetThrower/zorite/releases/download/v0.16.0/zorite_0.16.0_x64-setup.exe",
+            "hash": "3d982e125cb894765895661774cfdf668e6270d0267b04ee216108f25b2edea7"
         },
         "arm64": {
-            "url": "https://github.com/packetThrower/zorite/releases/download/v0.15.0/zorite_0.15.0_arm64-setup.exe",
-            "hash": "1afa8862213c928af3c7c1f873d2be2819e51a1d412c646eab7635d0541cbc0a"
+            "url": "https://github.com/packetThrower/zorite/releases/download/v0.16.0/zorite_0.16.0_arm64-setup.exe",
+            "hash": "250b83a701fb294ceabfb331a840b830e671a9ffe104599e251415ee28b157bc"
         }
     },
     "installer": {
